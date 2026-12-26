@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "MOCHI POP（もちポップ）",
+  "short_name": "MOCHI POP",
+  "description": "おもちの ぷくまると あそぶ、横スクロールアクションゲーム",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#59c3ec",
+  "theme_color": "#59c3ec",
+  "categories": ["games", "kids"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
