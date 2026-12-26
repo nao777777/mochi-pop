@@ -1,4 +1,4 @@
-const CACHE = 'mochipop-e3bc6ca751';
+const CACHE = 'mochipop-f8de456959';
 const FILES = ["./", "install.js", "manifest.webmanifest", "mochiy.woff2", "icon-192.png", "icon-512.png", "icon-maskable.png", "apple-touch-icon.png"];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
